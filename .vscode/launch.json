@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run Huffman Compressor",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/compressor.exe",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "MIMode": "gdb"
+        }
+    ]
+}
